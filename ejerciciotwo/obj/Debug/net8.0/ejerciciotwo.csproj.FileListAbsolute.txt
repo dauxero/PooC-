@@ -1,0 +1,14 @@
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\bin\Debug\net8.0\ejerciciotwo.exe
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\bin\Debug\net8.0\ejerciciotwo.deps.json
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\bin\Debug\net8.0\ejerciciotwo.runtimeconfig.json
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\bin\Debug\net8.0\ejerciciotwo.dll
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\bin\Debug\net8.0\ejerciciotwo.pdb
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\ejerciciotwo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\ejerciciotwo.AssemblyInfoInputs.cache
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\ejerciciotwo.AssemblyInfo.cs
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\ejerciciotwo.csproj.CoreCompileInputs.cache
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\ejerciciotwo.dll
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\refint\ejerciciotwo.dll
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\ejerciciotwo.pdb
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\ejerciciotwo.genruntimeconfig.cache
+C:\Users\genis\source\repos\ejercicioone\ejerciciotwo\obj\Debug\net8.0\ref\ejerciciotwo.dll

@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejerciciotwo\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejercicioone\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\IPrestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejercicioone\\IPrestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejercicioone\\Library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejercicioone\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejercicioone\\Material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejercicioone\\Magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejerciciotwo\\Store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\PaymentProcessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejerciciotwo\\PaymentProcessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\MethodsPayments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejerciciotwo\\MethodsPayments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejerciciotwo\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\IPaymentMethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ejerciciotwo\\IPaymentMethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 268,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:40:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Program.cs",
+              "RelativeDocumentMoniker": "ejerciciotwo\\Program.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Program.cs",
+              "RelativeToolTip": "ejerciciotwo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:32:57.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Book.cs",
+              "RelativeDocumentMoniker": "ejercicioone\\Book.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Book.cs",
+              "RelativeToolTip": "ejercicioone\\Book.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:29:20.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPrestable.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\IPrestable.cs",
+              "RelativeDocumentMoniker": "ejercicioone\\IPrestable.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\IPrestable.cs",
+              "RelativeToolTip": "ejercicioone\\IPrestable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:29:19.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Library.cs",
+              "RelativeDocumentMoniker": "ejercicioone\\Library.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Library.cs",
+              "RelativeToolTip": "ejercicioone\\Library.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:29:07.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Program.cs",
+              "RelativeDocumentMoniker": "ejercicioone\\Program.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Program.cs",
+              "RelativeToolTip": "ejercicioone\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:29:02.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Material.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Material.cs",
+              "RelativeDocumentMoniker": "ejercicioone\\Material.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Material.cs",
+              "RelativeToolTip": "ejercicioone\\Material.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:29:01.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Magazine.cs",
+              "RelativeDocumentMoniker": "ejercicioone\\Magazine.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejercicioone\\Magazine.cs",
+              "RelativeToolTip": "ejercicioone\\Magazine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:28:58.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Store.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Store.cs",
+              "RelativeDocumentMoniker": "ejerciciotwo\\Store.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Store.cs",
+              "RelativeToolTip": "ejerciciotwo\\Store.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:28:27.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaymentProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\PaymentProcessor.cs",
+              "RelativeDocumentMoniker": "ejerciciotwo\\PaymentProcessor.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\PaymentProcessor.cs",
+              "RelativeToolTip": "ejerciciotwo\\PaymentProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T14:57:51.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MethodsPayments.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\MethodsPayments.cs",
+              "RelativeDocumentMoniker": "ejerciciotwo\\MethodsPayments.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\MethodsPayments.cs",
+              "RelativeToolTip": "ejerciciotwo\\MethodsPayments.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T14:48:48.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Order.cs",
+              "RelativeDocumentMoniker": "ejerciciotwo\\Order.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\Order.cs",
+              "RelativeToolTip": "ejerciciotwo\\Order.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T14:40:15.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IPaymentMethod.cs",
+              "DocumentMoniker": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\IPaymentMethod.cs",
+              "RelativeDocumentMoniker": "ejerciciotwo\\IPaymentMethod.cs",
+              "ToolTip": "C:\\Users\\genis\\source\\repos\\ejerciciopoo\\ejerciciotwo\\IPaymentMethod.cs",
+              "RelativeToolTip": "ejerciciotwo\\IPaymentMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T14:31:35.158Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 132,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
